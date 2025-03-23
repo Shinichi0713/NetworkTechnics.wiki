@@ -1,0 +1,27 @@
+## linuxとは
+Linux（リナックス）は、コンピュータのオペレーティングシステム（OS）で、特にオープンソースであることが特徴。
+1991年にリーナス・トーバルズさんが開発を始めて、それ以来、多くの人々によって協力して開発された。
+スマホのAndroidやサーバーのシステムもLinuxを基にしてる。
+
+
+## コマンド
+#### sudo
+sudoコマンドは、一般ユーザーが一時的に特権（root権限）を取得して特定のコマンドを実行するためのツールです。以下はその基本的な使用法です：
+基本的な使用法: sudo <コマンド>の形式で使用します。
+
+[pystyle.info](https://www.bing.com/ck/a?!&&p=bda274cb542140bab2a87e203d806aa17bb9f290a2d733826c5973672cd79aabJmltdHM9MTc0MjY4ODAwMA&ptn=3&ver=2&hsh=4&fclid=05959615-f31c-6eb3-3934-99b8f2f66f49&psq=sudo+%e3%82%b3%e3%83%9e%e3%83%b3%e3%83%89&u=a1aHR0cHM6Ly9weXN0eWxlLmluZm8vbGludXgtc3Vkby8&ntb=1)
+特定のユーザーとして実行: sudo -u <ユーザー名> <コマンド>で特定のユーザーとしてコマンドを実行できます。
+
+[pystyle.info](https://www.bing.com/ck/a?!&&p=bda274cb542140bab2a87e203d806aa17bb9f290a2d733826c5973672cd79aabJmltdHM9MTc0MjY4ODAwMA&ptn=3&ver=2&hsh=4&fclid=05959615-f31c-6eb3-3934-99b8f2f66f49&psq=sudo+%e3%82%b3%e3%83%9e%e3%83%b3%e3%83%89&u=a1aHR0cHM6Ly9weXN0eWxlLmluZm8vbGludXgtc3Vkby8&ntb=1)
+特定のグループとして実行: sudo -g <グループ名> <コマンド>で特定のグループとしてコマンドを実行できます。
+
+[pystyle.info](https://www.bing.com/ck/a?!&&p=bda274cb542140bab2a87e203d806aa17bb9f290a2d733826c5973672cd79aabJmltdHM9MTc0MjY4ODAwMA&ptn=3&ver=2&hsh=4&fclid=05959615-f31c-6eb3-3934-99b8f2f66f49&psq=sudo+%e3%82%b3%e3%83%9e%e3%83%b3%e3%83%89&u=a1aHR0cHM6Ly9weXN0eWxlLmluZm8vbGludXgtc3Vkby8&ntb=1)
+セキュリティ向上: 一般ユーザーにrootユーザーのパスワードを知らせる必要がないため、セキュリティが向上します。
+
+[engineer-ninaritai.com](https://www.bing.com/ck/a?!&&p=dbb4c2d15a5c3b6eb73caa97ea60a5437030416d249bfda34bbb53ea4f211cf7JmltdHM9MTc0MjY4ODAwMA&ptn=3&ver=2&hsh=4&fclid=05959615-f31c-6eb3-3934-99b8f2f66f49&psq=sudo+%e3%82%b3%e3%83%9e%e3%83%b3%e3%83%89&u=a1aHR0cHM6Ly9lbmdpbmVlci1uaW5hcml0YWkuY29tL2xpbnV4LXN1ZG8v&ntb=1)
+Ubuntuでの使用: Ubuntuでは、デフォルトでrootユーザーにログインできないため、sudoコマンドを使用してroot権限を取得します。
+
+[qiita.com](https://www.bing.com/ck/a?!&&p=5e30c8c4f0f4c837ec06ded73599d5a34393ebdec4b0961997a92f565cde7dc3JmltdHM9MTc0MjY4ODAwMA&ptn=3&ver=2&hsh=4&fclid=05959615-f31c-6eb3-3934-99b8f2f66f49&psq=sudo+%e3%82%b3%e3%83%9e%e3%83%b3%e3%83%89&u=a1aHR0cHM6Ly9xaWl0YS5jb20vSnVpY2UvaXRlbXMvMjZmMDNmYzc0YjM2YWEyMGNhYjE&ntb=1)
+
+このように、sudoコマンドはLinux管理の基本的な部分となります。
+
