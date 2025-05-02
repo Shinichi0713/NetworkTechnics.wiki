@@ -1,6 +1,7 @@
 ## 2025/5
 ### 関数に複数の責務
 >focusDiffArea関数は、UIの更新、選択状態のリセット、フィードバックアイテムの選択など、複数の責務を持っています。
+メソッドが長く、複数の責務を持っています（例: [__detect_difference](vscode-file://vscode-app/c:/Users/yoshinsh.AP/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/code/electron-sandbox/workbench/workbench.html)）。単一責務の原則に従い、メソッドを分割して可読性を向上させるべきです。
 
 >idがハードコードされているため、htmlの変化に弱そう
 ```python
@@ -49,4 +50,6 @@ eventオブジェクトを利用してクリック位置や対象を取得し、
 クリック位置や対象が正しく取得されているか？
 これにより、既存の動作が影響を受けていないか？
 
+## 5. セッションIDの管理
+セッションIDが[uuid.uuid4()](vscode-file://vscode-app/c:/Users/yoshinsh.AP/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/code/electron-sandbox/workbench/workbench.html)で生成されていますが、セッション固定化攻撃を防ぐために、セッションIDを定期的に再生成する仕組みを導入するべきです。
 
